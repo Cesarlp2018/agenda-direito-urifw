@@ -294,6 +294,16 @@ a.link-card:hover{border-color:var(--gold)}
 .news-source{margin:0;font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:9px}
 .news-source strong{color:var(--text);font-weight:700}
 
+/* ENADE 2025 */
+.enade{background:#dbeafe;border:1px solid #a9c8f5;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);color:#17365d}
+.enade h2{margin:0;font-size:clamp(22px,3vw,30px);line-height:1.2;letter-spacing:-.01em;color:#12325e;max-width:34ch}
+.enade .enade-date{margin:10px 0 18px;font-size:16px;color:#2c4f7c}
+.enade-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.enade-list li{background:rgba(255,255,255,.78);border:1px solid #b9d2f7;border-radius:12px;padding:12px 14px;font-size:15.5px;line-height:1.4;color:#17365d}
+.enade-list li.enade-destaque{background:#1d4e89;border-color:#1d4e89;color:#fff;font-weight:800;font-size:17px}
+.enade-source{margin:16px 0 0;font-size:13.5px;color:#2c4f7c}
+@media(max-width:760px){.enade{padding:18px}.enade-list{grid-template-columns:1fr}}
+
 footer{margin-top:44px;background:var(--blue-dark);color:#f0dcd4;padding:26px 0 34px;font-size:13.5px}
 footer .wrap{display:grid;gap:8px}
 footer strong{color:#fff}
@@ -401,6 +411,28 @@ html,body{overflow-x:clip}
 </div>
 
 <main class="wrap">
+
+  <!-- ENADE 2025 -->
+  <section id="enade">
+    <div class="enade">
+      <h2>Confira o resultado do ENADE do Curso de Direito na nossa região (RS e SC)</h2>
+      <p class="enade-date">O resultado foi divulgado no dia 10/12.</p>
+      <ul class="enade-list">
+        <li class="enade-destaque">URI Frederico Westphalen/RS — conceito 4</li>
+        <li>UPF Passo Fundo/RS — conceito 4</li>
+        <li>CESURG Sarandi/RS — conceito 3</li>
+        <li>UPF Sarandi/RS — conceito 3</li>
+        <li>FAI Itapiranga/SC — conceito 3</li>
+        <li>UNOESC Pinhalzinho/SC — conceito 3</li>
+        <li>HORUS Pinhalzinho/SC — conceito 3</li>
+        <li>UNOCHAPECÓ Chapecó/SC — conceito 3</li>
+        <li>UNOESC Chapecó/SC — conceito 3</li>
+        <li>UNIJUÍ Ijuí/RS — conceito 3</li>
+        <li>UNIJUÍ Três Passos/RS — conceito 2</li>
+      </ul>
+      <p class="enade-source">Fonte: Inep, Enade 2025.</p>
+    </div>
+  </section>
 
   <!-- HORÁRIOS -->
   <section id="horarios">
