@@ -857,7 +857,7 @@ function renderTurmas(){
     });
     if(!rows.length) return;
     total+=rows.length;
-    html += '<article class="turma"><div class="turma-head"><div><h3>'+esc(t.nome)+'</h3><p>'+rows.length+' aula(s) na semana</p></div><span class="room">Sala '+esc(t.sala)+'</span></div>';
+    html += '<article class="turma"><div class="turma-head"><div><h3>'+esc(t.nome)+'</h3></div><span class="room">Sala '+esc(t.sala)+'</span></div>';
     html += '<table class="horario-table"><thead><tr><th>Dia</th><th>Disciplina</th><th>Professor(a)</th><th>Avaliação 1</th><th>Avaliação 2</th></tr></thead><tbody>';
     rows.forEach(function(a){
       html += '<tr><td class="day">'+esc(a[0].replace('-feira',''))+'</td><td>'+(a[2]?'<span class="bim">'+esc(a[2])+'</span>':'')+esc(a[1])+'</td><td class="prof">'+esc(a[3])+'</td>'+avCellHtml(av1Para(a),'p1')+avCellHtml(av2Para(a),'p2')+'</tr>';
