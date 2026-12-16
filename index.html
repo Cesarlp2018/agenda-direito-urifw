@@ -278,6 +278,11 @@ a.link-card:hover{border-color:var(--gold)}
 .link-card.is-pending{border-style:dashed;box-shadow:none}
 .link-card .link-pending{font-size:12px;font-weight:700;color:var(--amber);margin-top:5px}
 @media(prefers-color-scheme:dark){.link-card .link-pending{color:#f2c94c}}
+.links-group{margin-top:28px}
+.links-group h3{margin:0 0 12px;font-size:18px;line-height:1.25;display:flex;align-items:center;gap:10px}
+.links-group h3::after{content:"";flex:1;height:2px;background:var(--gold);border-radius:2px;opacity:.65}
+.links-grid.two{grid-template-columns:repeat(2,1fr)}
+@media(max-width:560px){.links-grid.two{grid-template-columns:1fr}}
 
 /* NOTÍCIAS JURÍDICAS */
 .news-updated{display:inline-flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700;color:var(--muted);white-space:nowrap}
@@ -726,6 +731,64 @@ html,body{overflow-x:clip}
         <span class="link-body"><b>Diretório Acadêmico · @dadireitouri</b><span>Representação estudantil e eventos discentes</span></span>
         <span class="link-arrow" aria-hidden="true">↗</span>
       </a>
+    </div>
+
+    <div class="links-group">
+      <h3>Legislação</h3>
+      <div class="links-grid two">
+        <a class="link-card" href="https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biblioteca-da-pr/legislacao" target="_blank" rel="noopener noreferrer">
+          <span class="link-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+          <span class="link-body"><b>Planalto · Portal da Legislação</b><span>Constituição, códigos e leis federais em texto compilado</span></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://www.lexml.gov.br/" target="_blank" rel="noopener noreferrer">
+          <span class="link-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+          <span class="link-body"><b>LexML Brasil</b><span>Busca única de legislação federal, estadual e municipal, jurisprudência e proposições</span></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="links-group">
+      <h3>Jurisprudência</h3>
+      <div class="links-grid two">
+        <a class="link-card" href="https://www.tjrs.jus.br/novo/solr/" target="_blank" rel="noopener noreferrer">
+          <span class="link-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span>
+          <span class="link-body"><b>TJRS · Jurisprudência</b><span>Decisões de 2º grau da Justiça estadual gaúcha</span></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://eproc-jur.trf4.jus.br/eproc2trf4/externo_controlador.php?acao=jurisprudencia@jurisprudencia/pesquisar" target="_blank" rel="noopener noreferrer">
+          <span class="link-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span>
+          <span class="link-body"><b>TRF4 · Jurisprudência</b><span>Justiça Federal da 4ª Região (RS, SC e PR): acórdãos e decisões monocráticas</span></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://jurisprudencia.stf.jus.br/" target="_blank" rel="noopener noreferrer">
+          <span class="link-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span>
+          <span class="link-body"><b>STF · Jurisprudência</b><span>Acórdãos, súmulas e decisões do Supremo Tribunal Federal</span></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://scon.stj.jus.br/" target="_blank" rel="noopener noreferrer">
+          <span class="link-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span>
+          <span class="link-body"><b>STJ · Jurisprudência</b><span>Acórdãos, súmulas e decisões do Superior Tribunal de Justiça</span></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="links-group">
+      <h3>OAB</h3>
+      <div class="links-grid two">
+        <a class="link-card" href="https://www.oabrs.org.br/" target="_blank" rel="noopener noreferrer">
+          <span class="link-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+          <span class="link-body"><b>OAB/RS</b><span>Seccional gaúcha: serviços e Portal da Advocacia</span></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://subsecoes.oabrs.org.br/frederico-westphalen" target="_blank" rel="noopener noreferrer">
+          <span class="link-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span class="link-body"><b>OAB Subseção Frederico Westphalen</b><span>Página da subseção local: notícias e informações</span></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
     </div>
   </section>
 
